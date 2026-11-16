@@ -5,41 +5,66 @@ import Cta from "@components/cta.astro";
 import Sectionhead from "@components/sectionhead.astro";
 import RentalListings from "@components/Rental-Listings.astro";
 ---
+
 <Layout title="Homes for Rent | Terre Haute, IN | Southard Homes LLC">
-    <Container>
-              <Sectionhead>
-                <Fragment slot="title">Homes for Rent</Fragment>
-                <Fragment slot="desc">Looking to rent a home? We can do that too!</Fragment>
-              </Sectionhead>
-<div class="pt-8">
-    <p class="text-lg text-slate-600 pb-4">
-        We buy local properties and bring them to their proper glory thanks to our other Quality Companies: Quality Roofing of Indiana LLC, Quality Electric of Indiana LLC, and Quality Excavating of Indiana LLC.
-    <br/>
-    And with our team of trusted local vendors, Southard Homes LLC has everything we need to get the job done.
-    <br/>
-        See one you like? Submit an application through our tenant portal on Doorloop*.</br><a href="tel:812-243-2759" target="_blank" class="text-[#ffca28] font-bold">Call us</a> any time to talk about inventory and options.
+  <Container>
+    <Sectionhead>
+      <Fragment slot="title">Homes for Rent</Fragment>
+      <Fragment slot="desc"
+        >Looking to rent a home? We can do that too!</Fragment
+      >
+    </Sectionhead>
+
+    <div class="pt-8">
+      <p class="text-lg text-slate-600 pb-4">
+        We buy local properties and bring them to their proper glory thanks to
+        our other Quality Companies: Quality Roofing of Indiana LLC, Quality
+        Electric of Indiana LLC, and Quality Excavating of Indiana LLC.
+        <br />
+        And with our team of trusted local vendors, Southard Homes LLC has everything
+        we need to get the job done.
+        <br />
+        See one you like? Submit an application through our tenant portal on Doorloop*.
+      </p><a
+        href="tel:812-243-2759"
+        target="_blank"
+        class="text-[#ffca28] font-bold">Call us</a
+      > any time to talk about inventory and options.
+    </div>
+    <p class="italic">
+      Policy Note: We are happy to allow pets, but damages are the renter's
+      responsibility. Deposit: $1,650 (refundable) + $100 monthly pet fee.
+    </p><br />
+    <p class="italic">
+      Doorloop Note: A $30 application fee will be processed upon submission to
+      cover the cost of a background check, TransUnion report, and credit card
+      processing fee.
     </p>
-    <p class=italic>Policy Note: We are happy to allow pets, but damages are the renter's responsibility. Deposit: $1,650 (refundable) + $100 monthly pet fee. </p><br/>
-    <p class=italic>Doorloop Note: A $30 application fee will be processed upon submission to cover the cost of a background check, TransUnion report, and credit card processing fee.</p>
-    </div>
+  </Container>
 
-<div class="py-8 justify-items-center">
+  <div class="py-8 justify-items-center">
     <RentalListings />
-    </div>
+  </div>
 
-<div class="text-center">
-<a href="https://southardhomesllc.app.doorloop.com/tenant-portal/rental-applications/listing?companyId=6747587dc1f13e76f53fc0f8&source=CompanyLink" target="_blank">
-    Submit an Application on<img id="dl" src="/brandeddl.png" alt="Doorloop Rental Application" class="object-contain h-30 w-40 flex"/>
-</a>
-</div>
+  <div class="text-center">
+    <a
+      href="https://southardhomesllc.app.doorloop.com/tenant-portal/rental-applications/listing?companyId=6747587dc1f13e76f53fc0f8&source=CompanyLink"
+      target="_blank">
+      Submit an Application on<img
+        id="dl"
+        src="/brandeddl.png"
+        alt="Doorloop Rental Application"
+        class="object-contain h-30 w-40 flex"
+      />
+    </a>
+  </div>
 
-            <Cta /> 
-    </Container>
-  </Layout>
+  <Cta />
+</Layout>
 
 <style>
-    #dl {
-        display: inline;
-        padding-left: 0.5rem;
-    }
+  #dl {
+    display: inline;
+    padding-left: 0.5rem;
+  }
 </style>

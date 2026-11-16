@@ -1,0 +1,32 @@
+---
+type TextColor = "primary" | "secondary";
+
+interface Props {
+  name: string;
+  nameColor?: TextColor;
+  label?: string;
+  labelColor?: TextColor;
+  details: string[];
+}
+
+const { name, nameColor = "secondary", label, labelColor = "primary", details } = Astro.props;
+const textColors = {
+  primary: "text-[#ffca28]",
+  secondary: "text-[#ffffff]",
+};
+---
+
+<section class="mt-8 px-5 py-10 text-center">
+  {label && <p class:list={["mb-2 text-2xl font-bold", textColors[labelColor]]}>{label}</p>}
+  <h2
+    class:list={[
+      "text-3xl font-bold lg:text-4xl lg:tracking-tight xl:text-5xl xl:tracking-tighter",
+      textColors[nameColor],
+    ]}>
+    {name}
+  </h2>
+  <ul class="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-2 text-lg">
+    {details.map((detail) => <li>{detail}</li>)}
+  </ul>
+  <slot />
+</section>

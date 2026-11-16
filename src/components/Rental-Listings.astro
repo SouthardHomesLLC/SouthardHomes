@@ -1,35 +1,52 @@
 ---
-import ListingCard from './ListingCard.astro';
+import ComingSoon from "./coming-soon.astro";
+import ListingCard from "./ListingCard.astro";
 ---
 
-<div class="mt-4 flex flex-wrap flex-col md:flex-row gap-4 md:mx-0">
-
-         <div class="text-center italic text-2xl pt-8 font-prose text-[#9b9b9b]">No rental homes available. Check back soon!</div>
-
-        <!-- <ListingCard
-        listingImg="https://i.postimg.cc/7YZCrGTZ/Pending-1663-7th-ave.png" 
-        listingAlt="1663 7th Avenue, Terre Haute"
-        listingAddress="1663 7th Avenue"
-        listingCityZip="Terre Haute, IN 47804"
-        listingPrice="$1,650/mo"
-        lBeds="3"
-        lBath="2"
-        lGarage="No Garage"
-        lsqFt="1,152"
-        listingLink="https://southardhomesllc.app.doorloop.com/tenant-portal/rental-applications/listing?companyId=6747587dc1f13e76f53fc0f8&source=CompanyLink"
-        /> -->
-
-        <!-- <ListingCard
-    listingImg="https://i.postimg.cc/ZKdHrcSn/Riley-Rental.jpg" 
-    listingAlt="3503 Riley Avenue"
-    listingAddress="3503 Riley Avenue"
-    listingCityZip="Terre Haute, IN 47803"
-    listingPrice="$1,450/mo"
-    priceUpdate="1-yr Lease"
-    lBeds="3"
-    lBath="1.5"
-    lGarage="2-Car Garage"
-    lsqFt="1,152"
-    listingLink="https://southardhomesllc.app.doorloop.com/tenant-portal/rental-applications/listing?companyId=6747587dc1f13e76f53fc0f8&listingId=684ddf999bcc5ce1e60c1934&source=CompanyLink"
-/> -->
+<div class="w-full">
+  <div class="mt-4 flex flex-wrap flex-col md:flex-row gap-4 md:mx-0">
+    <div class="text-center italic text-2xl pt-8 font-prose text-[#9b9b9b]">
+      No rental homes available. Check back soon!
     </div>
+
+    <!-- <ListingCard
+      listingImg="https://i.postimg.cc/7YZCrGTZ/Pending-1663-7th-ave.png"
+      listingAlt="1663 7th Avenue, Terre Haute"
+      listingAddress="1663 7th Avenue"
+      listingCityZip="Terre Haute, IN 47804"
+      listingPrice="$1,650/mo"
+      lBeds="3"
+      lBath="2"
+      lGarage="No Garage"
+      lsqFt="1,152"
+      listingLink="https://southardhomesllc.app.doorloop.com/tenant-portal/rental-applications/listing?companyId=6747587dc1f13e76f53fc0f8&source=CompanyLink"
+      /> -->
+
+    <!-- <ListingCard
+      listingImg="https://i.postimg.cc/ZKdHrcSn/Riley-Rental.jpg"
+      listingAlt="3503 Riley Avenue"
+      listingAddress="3503 Riley Avenue"
+      listingCityZip="Terre Haute, IN 47803"
+      listingPrice="$1,450/mo"
+      priceUpdate="1-yr Lease"
+      lBeds="3"
+      lBath="1.5"
+      lGarage="2-Car Garage"
+      lsqFt="1,152"
+      listingLink="https://southardhomesllc.app.doorloop.com/tenant-portal/rental-applications/listing?companyId=6747587dc1f13e76f53fc0f8&listingId=684ddf999bcc5ce1e60c1934&source=CompanyLink"
+      /> -->
+  </div>
+
+  <ComingSoon
+    name="Coming January 2027"
+    nameColor="secondary"
+    details={["2 bedrooms", "1 bathroom", "2-car garage", "$1,400/month"]}>
+    <p class="mt-4 text-lg">Tenant pays utilities. No pets allowed.</p>
+    <p class="mt-2 text-lg">Applications open January 1, 2027!</p>
+    <a
+      href="tel:812-243-2759"
+      class="mt-2 inline-block font-bold text-[#ffca28]">
+      Call 812-243-2759
+    </a>
+  </ComingSoon>
+</div>
