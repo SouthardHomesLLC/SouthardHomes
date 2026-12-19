@@ -1,5 +1,7 @@
 ---
 import ListingCard from "./ListingCard.astro";
+import winslow1930 from "@assets/ListingImages/1930 Front.png";
+import winslow1954 from "@assets/ListingImages/1954 Front.png";
 ---
 
 <div
@@ -8,7 +10,6 @@ import ListingCard from "./ListingCard.astro";
   id="listings-gallery">
   <!-- <h2>No Homes Listed. Check back later.</h2> -->
 
-  <!-- Remove this line and the 1 below it to uncommment this section -->
   <!-- 
 
   <ListingCard
@@ -87,7 +88,36 @@ import ListingCard from "./ListingCard.astro";
   />
 
   -->
-  <!-- Remove this line and the 1 above it to uncommment this section -->
+
+  <ListingCard
+    listingImg={winslow1930.src}
+    listingAddress="1930 Winslow Ave"
+    listingCityZip="Terre Haute, IN 47805"
+    listingPrice="$247,500"
+    lBeds="3"
+    lBath="2"
+    lGarage="2-Car Garage"
+    lsqFt="1,380"
+    floorplan2D=""
+    floorplan3D=""
+    videoTourLink=""
+    listingLink="https://www.realtor.com/realestateandhomes-detail/M9073775851"
+  />
+
+  <ListingCard
+    listingImg={winslow1954.src}
+    listingAddress="1954 Winslow Ave"
+    listingCityZip="Terre Haute, IN 47805"
+    listingPrice="$259,900"
+    lBeds="3"
+    lBath="2"
+    lGarage="2-Car Garage"
+    lsqFt="1,534"
+    floorplan2D=""
+    floorplan3D=""
+    videoTourLink=""
+    listingLink="https://www.realtor.com/realestateandhomes-detail/1954-Winslow-Ave_Terre-Haute_IN_47805_M99020-69336"
+  />
 </div>
 
 <script>

@@ -1,6 +1,10 @@
 ---
 import ComingSoon from "./coming-soon.astro";
 import ListingCard from "./ListingCard.astro";
+
+const details = ["2 bedrooms", "1 bathroom", "2-car garage", "$1,400/month"];
+const details2 = ["3 bedrooms", "2 bathroom", "$1,250/month"];
+const details3 = ["3 bedrooms", "1 bathroom", "1-car garage", "$1,450/month"];
 ---
 
 <div class="w-full">
@@ -40,7 +44,17 @@ import ListingCard from "./ListingCard.astro";
   <ComingSoon
     name="Coming January 2027"
     nameColor="secondary"
-    details={["2 bedrooms", "1 bathroom", "2-car garage", "$1,400/month"]}>
+    details={details}>
+    <ul class="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-2 text-lg">
+      {details2.map((detail) => (
+        <li>{detail}</li>
+      ))}
+    </ul>
+    <ul class="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-2 text-lg">
+      {details3.map((detail) => (
+        <li>{detail}</li>
+      ))}
+    </ul>
     <p class="mt-4 text-lg">Tenant pays utilities. No pets allowed.</p>
     <p class="mt-2 text-lg">Applications open January 1, 2027!</p>
     <a
